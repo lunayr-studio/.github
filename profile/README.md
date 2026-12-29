@@ -19,6 +19,14 @@
 
 We build **deterministic backends, strict API contracts, and applied AI workflows in lockstep** - no fragile prompt wrappers, no silent state drift. Every delivery is governed asynchronously through documented pull requests, automated verification, and **ISO/IEC 25010** acceptance criteria.
 
+### Featured Open-Source Repositories
+
+| Repository | Description | Primary Stack |
+|---|---|---|
+| [`playwright-release-gate`](https://github.com/lunayr-studio/playwright-release-gate) | Pre-deploy Playwright CI gate for visual layout overlaps, internal links, SEO/OpenGraph, and accessibility regressions | TypeScript, Playwright, GitHub Actions |
+| [`spring-nextjs-lockstep`](https://github.com/lunayr-studio/spring-nextjs-lockstep) | Contract-first B2B SaaS starter pairing Java 21 / Spring Boot 3 (OpenAPI 3, Flyway, PostgreSQL 16) with Next.js 15 TypeScript | Java 21, Spring Boot 3, Next.js 15, Docker |
+| [`.github`](https://github.com/lunayr-studio/.github) | Organization profile, security disclosure policy, and shared PR / issue governance templates | Markdown, GitHub Org Config |
+
 ### Core Stack
 
 - **Web, Mobile &amp; SaaS:** Next.js 15, React 19, Angular 17+, TypeScript, Stripe billing, multi-tenant portals, WCAG AA, i18n
