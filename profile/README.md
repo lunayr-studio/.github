@@ -26,6 +26,7 @@ We build **deterministic backends, strict API contracts, and applied AI workflow
 | [`playwright-release-gate`](https://github.com/lunayr-studio/playwright-release-gate) | Pre-deploy Playwright CI gate for visual layout overlaps, internal links, SEO/OpenGraph, and accessibility regressions | TypeScript, Playwright, GitHub Actions |
 | [`spring-nextjs-lockstep`](https://github.com/lunayr-studio/spring-nextjs-lockstep) | Contract-first B2B SaaS starter pairing Java 21 / Spring Boot 3 (OpenAPI 3, Flyway, PostgreSQL 16) with Next.js 15 TypeScript | Java 21, Spring Boot 3, Next.js 15, Docker |
 | [`async-llm-worker-kit`](https://github.com/lunayr-studio/async-llm-worker-kit) | Asynchronous FastAPI + Redis + Pydantic v2 worker starter with idempotency keys and deterministic fallback policies | Python 3.12, FastAPI, Redis, Pydantic v2 |
+| [`agent-trajectory-eval`](https://github.com/lunayr-studio/agent-trajectory-eval) | Deterministic CI evaluation harness for AI agent tool-calling trajectories, Pydantic schemas, and fault recovery | Python, Pydantic v2, Pytest |
 | [`angular-spring-enterprise-starter`](https://github.com/lunayr-studio/angular-spring-enterprise-starter) | Enterprise B2B portal starter pairing Java 21 / Spring Boot 3 (OpenAPI 3, Flyway, PostgreSQL 16) with Angular 19 | Java 21, Spring Boot 3, Angular 19, Docker |
 | [`.github`](https://github.com/lunayr-studio/.github) | Organization profile, security disclosure policy, and shared PR / issue governance templates | Markdown, GitHub Org Config |
 
