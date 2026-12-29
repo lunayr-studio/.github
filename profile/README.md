@@ -1,19 +1,40 @@
-# LUNAYR Studio
+<p align="center">
+  <a href="https://lunayr.fr/">
+    <img src="https://raw.githubusercontent.com/lunayr-studio/.github/main/assets/lunayr-banner.png" alt="LUNAYR Studio - AI & Software Engineering Studio" width="760" />
+  </a>
+</p>
 
-**B2B Software Engineering, Web & Mobile Apps, SaaS, Applied AI & Cloud Architecture**
-
-[lunayr.fr](https://lunayr.fr/) · [About & Legal](https://lunayr.fr/a-propos.html) · [Technical Blog](https://lunayr.fr/blog.html) · [LinkedIn](https://www.linkedin.com/company/lunayr-studio) · `contact@lunayr.fr`
+<p align="center">
+  <strong>B2B Software Engineering, SaaS Platforms, Applied AI &amp; Cloud Architecture</strong><br/>
+  <a href="https://lunayr.fr/">lunayr.fr</a> &middot;
+  <a href="https://lunayr.fr/a-propos.html">About &amp; Legal</a> &middot;
+  <a href="https://lunayr.fr/blog.html">Technical Blog</a> &middot;
+  <a href="https://www.linkedin.com/company/lunayr-studio">LinkedIn</a> &middot;
+  <a href="mailto:contact@lunayr.fr">contact@lunayr.fr</a>
+</p>
 
 ---
 
-### What We Build
-- **Web, Mobile & SaaS:** Next.js 15, React 19, React Native / Expo, Angular 17+, TypeScript, Stripe billing, multi-tenant portals, WCAG AA, i18n
-- **APIs, Real-Time & Cloud:** Python FastAPI, Node.js, Java 21 / Spring Boot 3, OpenAPI 3.0, WebSockets, Kafka / RabbitMQ, PostgreSQL 16, Redis, AWS / OVH
-- **Applied AI & Automation:** Production LLM / RAG pipelines, MCP servers, deterministic Python workflows
-- **Audit, Security & Operations:** Codebase rescue, CI/CD pipelines, Trivy security scans, OpenTelemetry observability, E2E testing, GDPR Privacy-by-Design
+### Engineering Thesis
+
+We build **deterministic backends, strict API contracts, and applied AI workflows in lockstep** - no fragile prompt wrappers, no silent state drift. Every delivery is governed asynchronously through documented pull requests, automated verification, and **ISO/IEC 25010** acceptance criteria.
+
+### Core Stack
+
+- **Web, Mobile &amp; SaaS:** Next.js 15, React 19, Angular 17+, TypeScript, Stripe billing, multi-tenant portals, WCAG AA, i18n
+- **Backends &amp; Cloud:** Java 21 / Spring Boot 3 (Virtual Threads, Clean Architecture), Python FastAPI, Node.js, OpenAPI 3.0, PostgreSQL 16, Redis, Docker, AWS / OVH
+- **Applied AI &amp; Automation:** Production LLM / RAG pipelines, typed inter-agent contracts (Pydantic), MCP servers, deterministic fallback workers
+- **Quality, Security &amp; Ops:** Playwright E2E gates, CI/CD automation, Trivy security scans, OpenTelemetry observability, GDPR Privacy-by-Design
 
 ### Engagement Models
-- **Turnkey Projects & SaaS MVPs (Fixed-Price / SOW)**
-- **Senior Embedded Engineering / Freelance (Daily Rate / TJM)**
-- **Private & Public Tenders (RFP / MAPA, Co-Contracting)**
-- **Architecture, Security & Performance Audits**
+
+- **Turnkey Builds &amp; SaaS MVPs** - Fixed-price Statement of Work (SOW) with milestone acceptance
+- **Senior Embedded Engineering** - Daily rate (TJM) integration alongside existing product and platform teams
+- **Private &amp; Public Tenders** - RFP / Appel d'Offre response, technical scoping, and co-contracting
+- **Architecture &amp; Codebase Audits** - Legacy rescue, security hardening, performance, and CI/CD stabilization
+
+---
+
+<p align="center">
+  Based in France &middot; Operating across Europe (FR / EN) &middot; Full IP transfer on delivery
+</p>
